@@ -1,6 +1,6 @@
 {
    "creator": "Yosys 0.64 (git sha1 6d2c445ae, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3)",
-   "invocation": "stat -json -liberty /foss/designs/integration_final/runs/RUN_2026-09-03_14-22-02/tmp/510fda776d564ac5b1cdb00d36c01cba.lib ",
+   "invocation": "stat -json -liberty /foss/designs/integration_final/runs/RUN_2026-11-28_15-38-20/tmp/76ed9ca9cfa34b3c84fb263a85feb0b4.lib ",
    "modules": {
       "\\A37_A": {
          "num_wires":         24148,

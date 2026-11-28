@@ -5,10 +5,10 @@ Clock Skew (Setup)
 ======================= min_ff_n40C_3v60 Corner ===================================
 
 Clock i_clk
-1.284871 source latency _36218_/CLK ^
--1.180238 target latency _35425_/CLK ^
+1.263896 source latency _36377_/CLK ^
+-1.138066 target latency _35693_/CLK ^
 0.500000 clock uncertainty
 0.000000 CRPR
 --------------
-0.604633 setup skew
+0.625830 setup skew
 

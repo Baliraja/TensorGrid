@@ -5,10 +5,10 @@ Clock Skew (Hold)
 ======================= nom_tt_025C_3v30 Corner ===================================
 
 Clock i_clk
-2.036701 source latency _36119_/CLK ^
--2.237808 target latency _35769_/CLK ^
+1.962151 source latency _35852_/CLK ^
+-2.159612 target latency _36478_/CLK ^
 -0.100000 clock uncertainty
 0.000000 CRPR
 --------------
--0.301108 hold skew
+-0.297460 hold skew
 

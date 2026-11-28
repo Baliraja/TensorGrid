@@ -48,7 +48,7 @@ module A37_A #(
     output logic o_uart_tx_OUT,
     output logic o_uart_tx_PDRV0,
     output logic o_uart_tx_PDRV1,
-        input  logic o_uart_tx_IN,
+    input  logic o_uart_tx_IN
 
 );
 

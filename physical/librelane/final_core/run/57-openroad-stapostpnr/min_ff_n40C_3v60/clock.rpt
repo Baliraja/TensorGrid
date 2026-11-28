@@ -19,24 +19,24 @@ Clock i_clk
 rise -> rise
     min     max
 0.000000 0.000000 source latency
-1.180238         network latency _35425_/CLK
-        1.306728 network latency _35769_/CLK
+1.137998         network latency _35549_/CLK
+        1.267738 network latency _36235_/CLK
 ---------------
-1.180238 1.306728 latency
-        0.126489 skew
+1.137998 1.267738 latency
+        0.129741 skew
 
 fall -> fall
     min     max
 0.000000 0.000000 source latency
-1.236778         network latency _35425_/CLK
-        1.362992 network latency _35769_/CLK
+1.194103         network latency _35549_/CLK
+        1.323478 network latency _36235_/CLK
 ---------------
-1.236778 1.362992 latency
-        0.126214 skew
+1.194103 1.323478 latency
+        0.129376 skew
 
 
 
 ===========================================================================
 report_clock_min_period
 ============================================================================
-i_clk period_min = 25.84 fmax = 38.70
+i_clk period_min = 24.97 fmax = 40.04

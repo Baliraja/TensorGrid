@@ -7,16 +7,16 @@
 Group                    Internal    Switching      Leakage        Total
                             Power        Power        Power        Power (Watts)
 ------------------------------------------------------------------------
-Sequential           2.994973e-03 2.213976e-05 2.521928e-07 3.017365e-03  57.7%
-Combinational        8.796024e-05 9.805447e-05 1.200184e-06 1.872149e-04   3.6%
-Clock                9.400650e-04 1.082839e-03 1.916009e-07 2.023096e-03  38.7%
+Sequential           2.994532e-03 2.280305e-05 2.524444e-07 3.017588e-03  57.7%
+Combinational        8.550524e-05 9.681530e-05 1.195028e-06 1.835156e-04   3.5%
+Clock                9.545683e-04 1.077916e-03 1.920134e-07 2.032677e-03  38.8%
 Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
 Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
 ------------------------------------------------------------------------
-Total                4.023000e-03 1.203033e-03 1.644337e-06 5.227678e-03 100.0%
-                            77.0%        23.0%         0.0%
-Writing metric power__internal__total: 0.004023000132292509
-Writing metric power__switching__total: 0.0012030332582071424
-Writing metric power__leakage__total: 1.6443373169749975e-6
-Writing metric power__total: 0.005227677524089813
+Total                4.034606e-03 1.197535e-03 1.639847e-06 5.233781e-03 100.0%
+                            77.1%        22.9%         0.0%
+Writing metric power__internal__total: 0.004034606274217367
+Writing metric power__switching__total: 0.0011975346133112907
+Writing metric power__leakage__total: 1.63984736900602e-6
+Writing metric power__total: 0.005233780946582556
 

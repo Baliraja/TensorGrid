@@ -1,5 +1,5 @@
 spec_blob_sha: 7398a4da36e4d6ad9f9b76c06813b073c9c0ed2f
-source_info: info/A37_info.yaml
+source_info: data/A37/info.yaml
 source_template: /Users/kanobailey/chipathon/2026/padring/chipathon2026-system/padring_template.cfg
 block: A
 team_code: A37_A
@@ -14,35 +14,35 @@ pads:
   io_type: ground
   cell: gf180mcu_fd_io__dvss
 - pin_index: 1
-  pin_name: VDD
+  pin_name: i_clk
   slot: W13
   instance: W13
-  io_type: power
-  cell: gf180mcu_fd_io__dvdd
+  io_type: input_cmos
+  cell: gf180mcu_fd_io__in_c
 - pin_index: 2
-  pin_name: i_clk
+  pin_name: i_rst_n
   slot: W14
   instance: W14
   io_type: input_cmos
   cell: gf180mcu_fd_io__in_c
 - pin_index: 3
-  pin_name: i_rst_n
+  pin_name: i_uart_rx
   slot: W15
   instance: W15
   io_type: input_cmos
   cell: gf180mcu_fd_io__in_c
 - pin_index: 4
-  pin_name: i_uart_rx
+  pin_name: o_uart_tx
   slot: W16
   instance: W16
-  io_type: input_cmos
-  cell: gf180mcu_fd_io__in_c
-- pin_index: 5
-  pin_name: o_uart_tx
-  slot: W17
-  instance: W17
   io_type: bidirectional
   cell: gf180mcu_fd_io__bi_t
+- pin_index: 5
+  pin_name: VDD
+  slot: W17
+  instance: W17
+  io_type: power
+  cell: gf180mcu_fd_io__dvdd
 - slot: W18
   instance: W18
   generated: true

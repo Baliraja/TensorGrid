@@ -1,6 +1,6 @@
 Reading timing models for corner nom_tt_025C_3v30…
 Reading timing library for the 'nom_tt_025C_3v30' corner at '/foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib'…
-Reading OpenROAD database at '/foss/designs/integration_final/runs/RUN_2026-09-03_14-22-02/37-openroad-resizertimingpostcts/A37_A.odb'…
+Reading OpenROAD database at '/foss/designs/integration_final/runs/RUN_2026-11-28_15-38-20/37-openroad-resizertimingpostcts/A37_A.odb'…
 Reading design constraints file at '/foss/designs/integration_final/constraints_core.sdc'…
 [INFO] No information on clock propagation in input SDC file-- propagating all clocks.
 [INFO] Setting signal min routing layer to: Metal2 and clock min routing layer to Metal2. 
@@ -17,7 +17,7 @@ Reading design constraints file at '/foss/designs/integration_final/constraints_
 [INFO GRT-0088] Layer Metal5  Track-Pitch = 0.9000  line-2-Via Pitch: 0.8200
 [INFO GRT-0003] Macros: 0
 [INFO GRT-0004] Blockages: 0
-[INFO GRT-0019] Found 111 clock nets.
+[INFO GRT-0019] Found 112 clock nets.
 [INFO GRT-0001] Minimum degree: 2
 [INFO GRT-0002] Maximum degree: 33
 
@@ -26,35 +26,35 @@ Reading design constraints file at '/foss/designs/integration_final/constraints_
 Layer     Direction    Resources     Resources    Reduction (%)
 ---------------------------------------------------------------
 Metal1     Horizontal          0             0          0.00%
-Metal2     Vertical       229056        151448          33.88%
-Metal3     Horizontal     248963        165216          33.64%
-Metal4     Vertical       232755        154928          33.44%
-Metal5     Horizontal     143533         96316          32.90%
+Metal2     Vertical       229182        151074          34.08%
+Metal3     Horizontal     248998        165250          33.63%
+Metal4     Vertical       231862        154541          33.35%
+Metal5     Horizontal     142616         94750          33.56%
 ---------------------------------------------------------------
 
 [INFO GRT-0101] Running extra iterations to remove overflow.
 [INFO GRT-0102] Start extra iteration 1/50
 [INFO GRT-0102] Start extra iteration 2/50
 [INFO GRT-0102] Start extra iteration 3/50
-[INFO GRT-0197] Via related to pin nodes: 134173
-[INFO GRT-0198] Via related Steiner nodes: 2986
+[INFO GRT-0197] Via related to pin nodes: 134235
+[INFO GRT-0198] Via related Steiner nodes: 2792
 [INFO GRT-0199] Via filling finished.
-[INFO GRT-0111] Final number of vias: 170182
-[INFO GRT-0112] Final usage 3D: 658933
+[INFO GRT-0111] Final number of vias: 169743
+[INFO GRT-0112] Final usage 3D: 652303
 
 [INFO GRT-0096] Final congestion report:
 Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
 ---------------------------------------------------------------------------------------
 Metal1               0             0            0.00%             0 /  0 /  0
-Metal2          151448         63310           41.80%             0 /  0 /  0
-Metal3          165216         64198           38.86%             0 /  0 /  0
-Metal4          154928         13506            8.72%             0 /  0 /  0
-Metal5           96316          7373            7.66%             0 /  0 /  0
+Metal2          151074         61420           40.66%             0 /  0 /  0
+Metal3          165250         62722           37.96%             0 /  0 /  0
+Metal4          154541         11689            7.56%             0 /  0 /  0
+Metal5           94750          7243            7.64%             0 /  0 /  0
 ---------------------------------------------------------------------------------------
-Total           567908        148387           26.13%             0 /  0 /  0
+Total           565615        143074           25.30%             0 /  0 /  0
 
-[INFO GRT-0018] Total wirelength: 1762748 um
-[INFO GRT-0014] Routed nets: 23023
+[INFO GRT-0018] Total wirelength: 1714465 um
+[INFO GRT-0014] Routed nets: 22908
 [INFO GRT-0303] Global routing runtime = 00:00:02
 Setting global connections for newly added cells…
 [INFO] Setting global connections...
@@ -64,12 +64,12 @@ Cell type report:                       Count       Area
   Endcap cell                             534    2344.47
   Tap cell                               7132   31312.33
   Tie cell                                 13     114.15
-  Clock buffer                            146    7898.33
-  Timing Repair Buffer                   3967   72454.77
-  Inverter                               1078    9702.78
-  Clock inverter                           54    1071.26
-  Sequential cell                        1291   96878.57
-  Multi-Input combinational cell        16560  319019.64
-  Total                                 30775  540796.30
-Writing OpenROAD database to '/foss/designs/integration_final/runs/RUN_2026-09-03_14-22-02/39-openroad-globalrouting/A37_A.odb'…
-Writing layout to '/foss/designs/integration_final/runs/RUN_2026-09-03_14-22-02/39-openroad-globalrouting/A37_A.def'…
+  Clock buffer                            148    7999.31
+  Timing Repair Buffer                   3851   70575.68
+  Inverter                               1078    9698.39
+  Clock inverter                           55    1123.94
+  Sequential cell                        1291   96975.16
+  Multi-Input combinational cell        16560  318696.94
+  Total                                 30662  538840.38
+Writing OpenROAD database to '/foss/designs/integration_final/runs/RUN_2026-11-28_15-38-20/39-openroad-globalrouting/A37_A.odb'…
+Writing layout to '/foss/designs/integration_final/runs/RUN_2026-11-28_15-38-20/39-openroad-globalrouting/A37_A.def'…

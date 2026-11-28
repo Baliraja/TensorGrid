@@ -835,7 +835,7 @@
 <polyline points="6.96153e-08 1356 1 1355" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="0 1280 350 1280 350 1355 5.22115e-06 1355 0 1280" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="1.04423e-06 1295 15 1280" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="175" y="1317.5" class="small">gf180mcu_fd_io__dvdd</text>
+<text text-anchor="middle" x="175" y="1317.5" class="small">gf180mcu_fd_io__in_c</text>
 <text text-anchor="middle" x="175" y="1337.5" class="small">W13</text>
 <polyline points="0 1275 350 1275 350 1280 3.48077e-07 1280 0 1275" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="6.96153e-08 1276 1 1275" style="stroke:#F25844;stroke-width:0.75" />
@@ -877,7 +877,7 @@
 <polyline points="6.96153e-08 1056 1 1055" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="0 980 350 980 350 1055 5.22115e-06 1055 0 980" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="1.04423e-06 995 15 980" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="175" y="1017.5" class="small">gf180mcu_fd_io__in_c</text>
+<text text-anchor="middle" x="175" y="1017.5" class="small">gf180mcu_fd_io__bi_t</text>
 <text text-anchor="middle" x="175" y="1037.5" class="small">W16</text>
 <polyline points="0 975 350 975 350 980 3.48077e-07 980 0 975" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="6.96153e-08 976 1 975" style="stroke:#F25844;stroke-width:0.75" />
@@ -891,7 +891,7 @@
 <polyline points="6.96153e-08 956 1 955" style="stroke:#F25844;stroke-width:0.75" />
 <polyline points="0 880 350 880 350 955 5.22115e-06 955 0 880" style="fill:#FAAD35;stroke:#F25844;stroke-width:0.5" />
 <polyline points="1.04423e-06 895 15 880" style="stroke:#F25844;stroke-width:0.75" />
-<text text-anchor="middle" x="175" y="917.5" class="small">gf180mcu_fd_io__bi_t</text>
+<text text-anchor="middle" x="175" y="917.5" class="small">gf180mcu_fd_io__dvdd</text>
 <text text-anchor="middle" x="175" y="937.5" class="small">W17</text>
 <polyline points="0 875 350 875 350 880 3.48077e-07 880 0 875" style="fill:#BFE1F3;stroke:#179AA9;stroke-width:0.25" />
 <polyline points="6.96153e-08 876 1 875" style="stroke:#F25844;stroke-width:0.75" />

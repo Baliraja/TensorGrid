@@ -1,20 +1,20 @@
 {
     "time": {
-        "cpu_time_user": "00:00:28.809",
-        "cpu_time_system": "00:00:00.380",
-        "runtime": "00:00:31.538",
+        "cpu_time_user": "00:00:29.949",
+        "cpu_time_system": "00:00:00.420",
+        "runtime": "00:00:32.346",
         "cpu_time_iowait": "00:00:00.000"
     },
     "peak_resources": {
-        "cpu_percent": 109.6,
+        "cpu_percent": 109.7,
         "memory_rss": "383MiB",
-        "memory_vms": "554MiB",
+        "memory_vms": "553MiB",
         "threads": 1
     },
     "avg_resources": {
-        "cpu_percent": 91.96265822784812,
+        "cpu_percent": 93.3049382716049,
         "memory_rss": "342MiB",
         "memory_vms": "514MiB",
-        "threads": 0.9968354430379747
+        "threads": 0.9969135802469136
     }
 }

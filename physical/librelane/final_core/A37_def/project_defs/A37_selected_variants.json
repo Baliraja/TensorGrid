@@ -1,57 +1,189 @@
 {
   "project_size": {
-    "source_gds": "/Users/kanobailey/chipathon/2026/gds/A37/integration_final.gds",
-    "top_cell": "integration_final",
-    "layer": 0,
-    "datatype": 0,
+    "source_gds": "/Users/kanobailey/chipathon/2026/data/A37/physical/librelane/final_core/run/final/gds/A37_A.gds",
+    "top_cell": "A37_A",
+    "block_type": "digital",
     "layout_dbu_microns": 0.001,
-    "rectangle_dbu": [
-      0,
-      0,
-      1000000,
-      1000000
+    "physical_bbox_dbu": [
+      30930,
+      30930,
+      1078990,
+      1078430
     ],
-    "width_microns": "1000",
-    "height_microns": "1000",
+    "physical_bbox_microns": [
+      "30.93",
+      "30.93",
+      "1078.99",
+      "1078.43"
+    ],
+    "prboundary_dbu": [
+      0,
+      0,
+      1110000,
+      1110000
+    ],
+    "prboundary_microns": [
+      "0",
+      "0",
+      "1110",
+      "1110"
+    ],
+    "width_microns": "1048.06",
+    "height_microns": "1047.5",
     "top_cell_text": [
       {
-        "text": "o_uart_tx",
+        "text": "VDD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VDD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VDD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VDD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VDD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VDD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VSS",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VSS",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VSS",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VSS",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VSS",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "VSS",
         "layer": 36,
         "datatype": 10
       },
       {
         "text": "i_clk",
-        "layer": 42,
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "i_clk_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "i_clk_PU",
+        "layer": 36,
         "datatype": 10
       },
       {
         "text": "i_rst_n",
-        "layer": 42,
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "i_rst_n_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "i_rst_n_PU",
+        "layer": 36,
         "datatype": 10
       },
       {
         "text": "i_uart_rx",
-        "layer": 42,
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "VDD",
-        "layer": 46,
+        "text": "i_uart_rx_PD",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "VSS",
-        "layer": 46,
+        "text": "i_uart_rx_PU",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "VDD",
-        "layer": 81,
+        "text": "o_uart_tx_CS",
+        "layer": 36,
         "datatype": 10
       },
       {
-        "text": "VSS",
-        "layer": 81,
+        "text": "o_uart_tx_IE",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_IN",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_OE",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_OUT",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_PD",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_PDRV0",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_PDRV1",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_PU",
+        "layer": 36,
+        "datatype": 10
+      },
+      {
+        "text": "o_uart_tx_SL",
+        "layer": 36,
         "datatype": 10
       }
     ]

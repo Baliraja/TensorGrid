@@ -2,11 +2,15 @@
   {
    "pins": [
       [
+        "I",
+        "ZN",
         "VDD",
         "VNW",
         "VPW",
         "VSS"
       ], [
+        "I",
+        "ZN",
         "VDD",
         "VNW",
         "VPW",
@@ -17,15 +21,11 @@
   {
    "pins": [
       [
-        "I",
-        "ZN",
         "VDD",
         "VNW",
         "VPW",
         "VSS"
       ], [
-        "I",
-        "ZN",
         "VDD",
         "VNW",
         "VPW",
@@ -170,21 +170,6 @@
   {
    "pins": [
       [
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
         "D",
         "RN",
         "CLK",
@@ -198,38 +183,6 @@
         "RN",
         "CLK",
         "Q",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
         "VDD",
         "VNW",
         "VPW",
@@ -366,6 +319,59 @@
   {
    "pins": [
       [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
         "I",
         "Z",
         "VDD",
@@ -452,6 +458,21 @@
   {
    "pins": [
       [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
         "I",
         "Z",
         "VDD",
@@ -524,25 +545,6 @@
         "A2",
         "A3",
         "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "Z",
         "VDD",
         "VNW",
         "VPW",
@@ -770,6 +772,44 @@
   {
    "pins": [
       [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
         "A1",
         "A2",
         "A3",
@@ -986,25 +1026,6 @@
   {
    "pins": [
       [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
         "A1",
         "A2",
         "A3",
@@ -1031,14 +1052,14 @@
    "pins": [
       [
         "I",
-        "Z",
+        "ZN",
         "VDD",
         "VNW",
         "VPW",
         "VSS"
       ], [
         "I",
-        "Z",
+        "ZN",
         "VDD",
         "VNW",
         "VPW",
@@ -1168,8 +1189,6 @@
       [
         "A1",
         "A2",
-        "A3",
-        "A4",
         "ZN",
         "VDD",
         "VNW",
@@ -1178,49 +1197,7 @@
       ], [
         "A1",
         "A2",
-        "A3",
-        "A4",
         "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "A3",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "A3",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "Z",
         "VDD",
         "VNW",
         "VPW",
@@ -1283,6 +1260,7 @@
       [
         "A1",
         "A2",
+        "A3",
         "ZN",
         "VDD",
         "VNW",
@@ -1291,6 +1269,7 @@
       ], [
         "A1",
         "A2",
+        "A3",
         "ZN",
         "VDD",
         "VNW",
@@ -1489,287 +1468,6 @@
       [
         "A1",
         "A2",
-        "B",
-        "C",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "B",
-        "C",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "B",
-        "C",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "B",
-        "C",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "B1",
-        "B2",
-        "C",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "B1",
-        "B2",
-        "C",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "B",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "B",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "A3",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "A3",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "A1",
-        "A2",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "A1",
-        "A2",
         "A3",
         "A4",
         "ZN",
@@ -1795,6 +1493,52 @@
       [
         "A1",
         "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
         "B1",
         "B2",
         "C",
@@ -1828,6 +1572,186 @@
         "VSS"
       ], [
         "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "D",
+        "CLK",
+        "Q",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "I",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C",
         "ZN",
         "VDD",
         "VNW",
@@ -1891,8 +1815,8 @@
       [
         "A1",
         "A2",
-        "A3",
-        "B",
+        "B1",
+        "B2",
         "ZN",
         "VDD",
         "VNW",
@@ -1901,8 +1825,8 @@
       ], [
         "A1",
         "A2",
-        "A3",
-        "B",
+        "B1",
+        "B2",
         "ZN",
         "VDD",
         "VNW",
@@ -1914,20 +1838,14 @@
   {
    "pins": [
       [
-        "A1",
-        "A2",
-        "B1",
-        "B2",
+        "I",
         "ZN",
         "VDD",
         "VNW",
         "VPW",
         "VSS"
       ], [
-        "A1",
-        "A2",
-        "B1",
-        "B2",
+        "I",
         "ZN",
         "VDD",
         "VNW",
@@ -2056,6 +1974,31 @@
         "A2",
         "A3",
         "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
         "Z",
         "VDD",
         "VNW",
@@ -2078,25 +2021,6 @@
    "pins": [
       [
         "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "ZN",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
-        "I",
         "Z",
         "VDD",
         "VNW",
@@ -2125,6 +2049,65 @@
       ], [
         "A1",
         "A2",
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
+        "ZN",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "Z",
+        "VDD",
+        "VNW",
+        "VPW",
+        "VSS"
+      ], [
         "Z",
         "VDD",
         "VNW",
@@ -2227,7 +2210,7 @@
         "A1",
         "A2",
         "A3",
-        "A4",
+        "B",
         "ZN",
         "VDD",
         "VNW",
@@ -2237,7 +2220,7 @@
         "A1",
         "A2",
         "A3",
-        "A4",
+        "B",
         "ZN",
         "VDD",
         "VNW",
@@ -2274,29 +2257,9 @@
   {
    "pins": [
       [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ], [
-        "I",
-        "Z",
-        "VDD",
-        "VNW",
-        "VPW",
-        "VSS"
-      ]
-   ]
-  },
-  {
-   "pins": [
-      [
         "A1",
         "A2",
-        "B1",
-        "B2",
+        "A3",
         "ZN",
         "VDD",
         "VNW",
@@ -2305,8 +2268,7 @@
       ], [
         "A1",
         "A2",
-        "B1",
-        "B2",
+        "A3",
         "ZN",
         "VDD",
         "VNW",
@@ -2322,8 +2284,6 @@
         "A2",
         "B1",
         "B2",
-        "C1",
-        "C2",
         "ZN",
         "VDD",
         "VNW",
@@ -2334,8 +2294,6 @@
         "A2",
         "B1",
         "B2",
-        "C1",
-        "C2",
         "ZN",
         "VDD",
         "VNW",
@@ -2374,224 +2332,220 @@
    ],
    "devices": [
        [
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_1", 1053],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_8", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__fillcap_4", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_1", 1056],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_16", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi22_1", 576],
          ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 86],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 1406],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 93],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 4301],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_8", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_1", 1065],
-         ["gf180mcu_fd_sc_mcu7t5v0__tiel", 10],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_32", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_1", 605],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 1131],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_64", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 1405],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 94],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 4305],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_1", 1056],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_1", 606],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 1132],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_16", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 1520],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 1796],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_2", 1683],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_1", 491],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 1800],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_2", 1711],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_32", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_1", 1116],
+         ["gf180mcu_fd_sc_mcu7t5v0__dlyb_1", 228],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 172],
          ["gf180mcu_fd_sc_mcu7t5v0__oai31_1", 327],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_2", 167],
-         ["gf180mcu_fd_sc_mcu7t5v0__dlyb_1", 239],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_1", 1171],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_2", 580],
-         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 505],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 385],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_3", 92],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_2", 170],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_3", 91],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_64", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_1", 465],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_2", 525],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 506],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 384],
          ["gf180mcu_fd_sc_mcu7t5v0__xnor2_1", 821],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 366],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 371],
          ["gf180mcu_fd_sc_mcu7t5v0__xnor3_1", 106],
          ["gf180mcu_fd_sc_mcu7t5v0__mux2_2", 638],
          ["gf180mcu_fd_sc_mcu7t5v0__oai22_1", 276],
          ["gf180mcu_fd_sc_mcu7t5v0__oai222_1", 37],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 126],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 125],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_1", 344],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai31_2", 6],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor3_4", 14],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_8", 135],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_2", 7],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_4", 183],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_8", 55],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_4", 15],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_8", 132],
          ["gf180mcu_fd_sc_mcu7t5v0__and4_1", 34],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_8", 49],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor2_4", 76],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffq_1", 38],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_4", 17],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_12", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_2", 89],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffq_1", 37],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_4", 23],
          ["gf180mcu_fd_sc_mcu7t5v0__or3_1", 54],
          ["gf180mcu_fd_sc_mcu7t5v0__xor3_1", 138],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_4", 28],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 154],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor4_1", 55],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_4", 174],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 162],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand2_2", 48],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_4", 19],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_1", 56],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_2", 20],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 163],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_2", 46],
          ["gf180mcu_fd_sc_mcu7t5v0__nand4_1", 71],
          ["gf180mcu_fd_sc_mcu7t5v0__oai21_4", 21],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai211_2", 29],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor4_2", 6],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor3_2", 9],
-         ["gf180mcu_fd_sc_mcu7t5v0__tieh", 3],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_2", 40],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai32_2", 12],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor2_2", 85],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand3_4", 2],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 27],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_2", 23],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_4", 68],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_2", 38],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 29],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_2", 7],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_2", 8],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai32_2", 10],
          ["gf180mcu_fd_sc_mcu7t5v0__mux4_1", 18],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai221_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai221_2", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi221_4", 14],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi222_1", 36],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_4", 13],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_4", 14],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_4", 12],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi211_4", 4],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand2_4", 34],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_2", 4],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_4", 32],
          ["gf180mcu_fd_sc_mcu7t5v0__oai221_4", 3],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_2", 22],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_3", 13],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_2", 2],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_12", 3],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_8", 4],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_12", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai21_2", 13],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffq_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_8", 8],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_2", 14],
          ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_16", 9],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand3_2", 6],
          ["gf180mcu_fd_sc_mcu7t5v0__xor2_2", 15],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor4_4", 11],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_2", 2],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_12", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai22_4", 5],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand4_4", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai31_4", 2],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai22_2", 3],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_3", 7],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_4", 4],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai211_4", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_2", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_4", 6],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand4_2", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_4", 6],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 13],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_12", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_4", 4],
          ["gf180mcu_fd_sc_mcu7t5v0__oai33_4", 6],
          ["gf180mcu_fd_sc_mcu7t5v0__and2_4", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_2", 4],
          ["gf180mcu_fd_sc_mcu7t5v0__or4_1", 7],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 9],
          ["gf180mcu_fd_sc_mcu7t5v0__buf_20", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__and2_2", 5],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_2", 4],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_2", 5],
+         ["gf180mcu_fd_sc_mcu7t5v0__tiel", 10],
+         ["gf180mcu_fd_sc_mcu7t5v0__tieh", 3],
          ["gf180mcu_fd_sc_mcu7t5v0__xnor2_2", 2],
          ["gf180mcu_fd_sc_mcu7t5v0__and3_2", 2],
          ["gf180mcu_fd_sc_mcu7t5v0__dffsnq_1", 3],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_4", 3],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand4_2", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_4", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi22_4", 2],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_12", 2],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_4", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi22_2", 1],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_2", 2],
          ["gf180mcu_fd_sc_mcu7t5v0__dffsnq_2", 1 ]
        ], [
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_1", 1053 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_8", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__fillcap_4", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_1", 1056 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_16", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi22_1", 576 ],
          ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 86 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 1406 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 93 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 4301 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_8", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_1", 1065 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__tiel", 10 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_32", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_1", 605 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 1131 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_64", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 1405 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 94 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 4305 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_1", 1056 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_1", 606 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 1132 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_16", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 1520 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 1796 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_2", 1683 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_1", 491 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 1800 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_2", 1711 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_32", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_1", 1116 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dlyb_1", 228 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 172 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai31_1", 327 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_2", 167 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__dlyb_1", 239 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_1", 1171 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_2", 580 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 505 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 385 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_3", 92 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_2", 170 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_3", 91 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__fillcap_64", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_1", 465 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_2", 525 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 506 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 384 ],
          ["gf180mcu_fd_sc_mcu7t5v0__xnor2_1", 821 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 366 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 371 ],
          ["gf180mcu_fd_sc_mcu7t5v0__xnor3_1", 106 ],
          ["gf180mcu_fd_sc_mcu7t5v0__mux2_2", 638 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai22_1", 276 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai222_1", 37 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 126 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 125 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_1", 344 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai31_2", 6 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor3_4", 14 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_8", 135 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_2", 7 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_4", 183 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_8", 55 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_4", 15 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_8", 132 ],
          ["gf180mcu_fd_sc_mcu7t5v0__and4_1", 34 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_8", 49 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor2_4", 76 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffq_1", 38 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_4", 17 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__buf_12", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_2", 89 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffq_1", 37 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_4", 23 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or3_1", 54 ],
          ["gf180mcu_fd_sc_mcu7t5v0__xor3_1", 138 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_4", 28 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 154 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor4_1", 55 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_4", 174 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 162 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand2_2", 48 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_4", 19 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_1", 56 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_2", 20 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 163 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_2", 46 ],
          ["gf180mcu_fd_sc_mcu7t5v0__nand4_1", 71 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai21_4", 21 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai211_2", 29 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor4_2", 6 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor3_2", 9 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__tieh", 3 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_2", 40 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai32_2", 12 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor2_2", 85 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand3_4", 2 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 27 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_2", 23 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_4", 68 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_2", 38 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 29 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor3_2", 7 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_2", 8 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai32_2", 10 ],
          ["gf180mcu_fd_sc_mcu7t5v0__mux4_1", 18 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai221_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai221_2", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi221_4", 14 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi222_1", 36 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_4", 13 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi21_4", 14 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_4", 12 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi211_4", 4 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand2_4", 34 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_2", 4 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand2_4", 32 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai221_4", 3 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_2", 22 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_3", 13 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_2", 2 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__buf_12", 3 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_8", 4 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_12", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai21_2", 13 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__dffq_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_8", 8 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai21_2", 14 ],
          ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_16", 9 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand3_2", 6 ],
          ["gf180mcu_fd_sc_mcu7t5v0__xor2_2", 15 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nor4_4", 11 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_2", 2 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_12", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai22_4", 5 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand4_4", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai31_4", 2 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai22_2", 3 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_3", 7 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_4", 4 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__oai211_4", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi221_2", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_4", 6 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand4_2", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai22_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__clkinv_4", 6 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 13 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_12", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai211_4", 4 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai33_4", 6 ],
          ["gf180mcu_fd_sc_mcu7t5v0__and2_4", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor4_2", 4 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or4_1", 7 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 9 ],
          ["gf180mcu_fd_sc_mcu7t5v0__buf_20", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__and2_2", 5 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_2", 4 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__aoi211_2", 5 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__tiel", 10 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__tieh", 3 ],
          ["gf180mcu_fd_sc_mcu7t5v0__xnor2_2", 2 ],
          ["gf180mcu_fd_sc_mcu7t5v0__and3_2", 2 ],
          ["gf180mcu_fd_sc_mcu7t5v0__dffsnq_1", 3 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_4", 3 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__nand4_2", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__oai31_4", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi22_4", 2 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_12", 2 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_4", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi22_2", 1 ],
-         ["gf180mcu_fd_sc_mcu7t5v0__aoi222_2", 2 ],
          ["gf180mcu_fd_sc_mcu7t5v0__dffsnq_2", 1 ]
        ]
    ],
    "nets": [
-    23785,
-    23785
+    23692,
+    23692
    ],
    "badnets": [
    ],
@@ -2602,10 +2556,10 @@
         "o_uart_tx_PU",
         "o_uart_tx_PDRV1",
         "o_uart_tx_PD",
+        "i_clk_PD",
         "o_uart_tx_IE",
         "i_uart_rx_PU",
         "i_uart_rx_PD",
-        "i_clk_PD",
         "i_rst_n_PD",
         "i_clk_PU",
         "o_uart_tx_SL",
@@ -2624,10 +2578,10 @@
         "o_uart_tx_PU",
         "o_uart_tx_PDRV1",
         "o_uart_tx_PD",
+        "i_clk_PD",
         "o_uart_tx_IE",
         "i_uart_rx_PU",
         "i_uart_rx_PD",
-        "i_clk_PD",
         "i_rst_n_PD",
         "i_clk_PU",
         "o_uart_tx_SL",

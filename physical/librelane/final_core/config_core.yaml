@@ -130,12 +130,12 @@ RT_CLOCK_MAX_LAYER: Metal3
 
 PDN_VWIDTH: 5 #1.6
 PDN_HWIDTH: 5 #1.6
-PDN_VSPACING: 5
-PDN_HSPACING: 7
+PDN_VSPACING: 10
+PDN_HSPACING: 10
 PDN_VPITCH: 98 # integer multiple of std cell height
 PDN_HPITCH: 98 # integer multiple of std cell height
 PDN_VOFFSET: 53.56
-PDN_HOFFSET: 40.82
+PDN_HOFFSET: 33.5
 
 
 # PDN - Ring

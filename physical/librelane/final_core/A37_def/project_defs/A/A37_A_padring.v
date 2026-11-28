@@ -87,25 +87,25 @@ module A37_A_padring (
     W20,
     W21,
     W22,
+    W13_PU,
+    W13_PD,
+    W13_Y,
     W14_PU,
     W14_PD,
     W14_Y,
     W15_PU,
     W15_PD,
     W15_Y,
+    W16_CS,
+    W16_SL,
+    W16_IE,
+    W16_OE,
     W16_PU,
     W16_PD,
-    W16_Y,
-    W17_CS,
-    W17_SL,
-    W17_IE,
-    W17_OE,
-    W17_PU,
-    W17_PD,
-    W17_A,
-    W17_PDRV0,
-    W17_PDRV1,
-    W17_Y
+    W16_A,
+    W16_PDRV0,
+    W16_PDRV1,
+    W16_Y
 );
   inout N01;
   inout N02;
@@ -195,25 +195,25 @@ module A37_A_padring (
   inout W20;
   inout W21;
   inout W22;
+  input W13_PU;
+  input W13_PD;
+  output W13_Y;
   input W14_PU;
   input W14_PD;
   output W14_Y;
   input W15_PU;
   input W15_PD;
   output W15_Y;
+  input W16_CS;
+  input W16_SL;
+  input W16_IE;
+  input W16_OE;
   input W16_PU;
   input W16_PD;
+  input W16_A;
+  input W16_PDRV0;
+  input W16_PDRV1;
   output W16_Y;
-  input W17_CS;
-  input W17_SL;
-  input W17_IE;
-  input W17_OE;
-  input W17_PU;
-  input W17_PD;
-  input W17_A;
-  input W17_PDRV0;
-  input W17_PDRV1;
-  output W17_Y;
   wire FLOAT_VDD_1;
 
 
@@ -272,12 +272,12 @@ module A37_A_padring (
   gf180mcu_fd_io__asig_5p0 W09 (.ASIG5V(W09), .VSS(W12), .DVSS(W12), .VDD(FLOAT_VDD_1), .DVDD(FLOAT_VDD_1));
   gf180mcu_fd_io__asig_5p0 W10 (.ASIG5V(W10), .VSS(W12), .DVSS(W12), .VDD(FLOAT_VDD_1), .DVDD(FLOAT_VDD_1));
   gf180mcu_fd_io__asig_5p0 W11 (.ASIG5V(W11), .VSS(W12), .DVSS(W12), .VDD(FLOAT_VDD_1), .DVDD(FLOAT_VDD_1));
-  gf180mcu_fd_io__dvss W12 (.DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__dvdd W13 (.DVDD(W13), .VSS(W12), .DVSS(W12));
-  gf180mcu_fd_io__in_c W14 (.PU(W14_PU), .PD(W14_PD), .Y(W14_Y), .PAD(W14), .VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__in_c W15 (.PU(W15_PU), .PD(W15_PD), .Y(W15_Y), .PAD(W15), .VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__in_c W16 (.PU(W16_PU), .PD(W16_PD), .Y(W16_Y), .PAD(W16), .VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__bi_t W17 (.CS(W17_CS), .SL(W17_SL), .IE(W17_IE), .OE(W17_OE), .PU(W17_PU), .PD(W17_PD), .A(W17_A), .PDRV0(W17_PDRV0), .PDRV1(W17_PDRV1), .Y(W17_Y), .PAD(W17), .VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
+  gf180mcu_fd_io__dvss W12 (.DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__in_c W13 (.PU(W13_PU), .PD(W13_PD), .Y(W13_Y), .PAD(W13), .VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__in_c W14 (.PU(W14_PU), .PD(W14_PD), .Y(W14_Y), .PAD(W14), .VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__in_c W15 (.PU(W15_PU), .PD(W15_PD), .Y(W15_Y), .PAD(W15), .VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__bi_t W16 (.CS(W16_CS), .SL(W16_SL), .IE(W16_IE), .OE(W16_OE), .PU(W16_PU), .PD(W16_PD), .A(W16_A), .PDRV0(W16_PDRV0), .PDRV1(W16_PDRV1), .Y(W16_Y), .PAD(W16), .VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__dvdd W17 (.DVDD(W17), .VSS(W12), .DVSS(W12));
   gf180mcu_fd_io__asig_5p0 W18 (.ASIG5V(W18), .VSS(W12), .DVSS(W12), .VDD(FLOAT_VDD_1), .DVDD(FLOAT_VDD_1));
   gf180mcu_fd_io__asig_5p0 W19 (.ASIG5V(W19), .VSS(W12), .DVSS(W12), .VDD(FLOAT_VDD_1), .DVDD(FLOAT_VDD_1));
   gf180mcu_fd_io__asig_5p0 W20 (.ASIG5V(W20), .VSS(W12), .DVSS(W12), .VDD(FLOAT_VDD_1), .DVDD(FLOAT_VDD_1));
@@ -599,31 +599,31 @@ module A37_A_padring (
   gf180mcu_fd_io__brk5 BRK_W11_3 (.VSS(W12));
   gf180mcu_fd_io__brk5 BRK_W11_4 (.VSS(W12));
   gf180mcu_fd_io__brk5 BRK_W11_5 (.VSS(W12));
-  gf180mcu_fd_io__fill5 FILL_W12_1 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W12_2 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W12_3 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W12_4 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W12_5 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W13_1 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W13_2 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W13_3 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W13_4 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W13_5 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W14_1 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W14_2 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W14_3 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W14_4 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W14_5 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W15_1 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W15_2 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W15_3 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W15_4 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W15_5 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W16_1 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W16_2 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W16_3 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W16_4 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
-  gf180mcu_fd_io__fill5 FILL_W16_5 (.VSS(W12), .DVSS(W12), .VDD(W13), .DVDD(W13));
+  gf180mcu_fd_io__fill5 FILL_W12_1 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W12_2 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W12_3 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W12_4 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W12_5 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W13_1 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W13_2 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W13_3 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W13_4 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W13_5 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W14_1 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W14_2 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W14_3 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W14_4 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W14_5 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W15_1 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W15_2 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W15_3 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W15_4 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W15_5 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W16_1 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W16_2 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W16_3 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W16_4 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
+  gf180mcu_fd_io__fill5 FILL_W16_5 (.VSS(W12), .DVSS(W12), .VDD(W17), .DVDD(W17));
   gf180mcu_fd_io__brk5 BRK_W17_1 (.VSS(W12));
   gf180mcu_fd_io__brk5 BRK_W17_2 (.VSS(W12));
   gf180mcu_fd_io__brk5 BRK_W17_3 (.VSS(W12));

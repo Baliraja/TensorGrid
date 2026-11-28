@@ -5,10 +5,10 @@ Clock Skew (Setup)
 ======================= nom_tt_025C_3v30 Corner ===================================
 
 Clock i_clk
-2.236379 source latency _35873_/CLK ^
--2.047999 target latency _36473_/CLK ^
+2.159983 source latency _36377_/CLK ^
+-1.940966 target latency _35693_/CLK ^
 0.500000 clock uncertainty
 0.000000 CRPR
 --------------
-0.688380 setup skew
+0.719018 setup skew
 

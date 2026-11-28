@@ -2,18 +2,17 @@
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ Buffer                                                                                                                             ┃ Count                   ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ gf180mcu_fd_sc_mcu7t5v0__buf_1                                                                                                     │ 491                     │
-│ gf180mcu_fd_sc_mcu7t5v0__buf_12                                                                                                    │ 3                       │
-│ gf180mcu_fd_sc_mcu7t5v0__buf_2                                                                                                     │ 1683                    │
+│ gf180mcu_fd_sc_mcu7t5v0__buf_1                                                                                                     │ 465                     │
+│ gf180mcu_fd_sc_mcu7t5v0__buf_12                                                                                                    │ 1                       │
+│ gf180mcu_fd_sc_mcu7t5v0__buf_2                                                                                                     │ 1711                    │
 │ gf180mcu_fd_sc_mcu7t5v0__buf_20                                                                                                    │ 1                       │
-│ gf180mcu_fd_sc_mcu7t5v0__buf_3                                                                                                     │ 92                      │
-│ gf180mcu_fd_sc_mcu7t5v0__buf_4                                                                                                     │ 174                     │
-│ gf180mcu_fd_sc_mcu7t5v0__buf_8                                                                                                     │ 49                      │
-│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_1                                                                                                  │ 1171                    │
-│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_12                                                                                                 │ 2                       │
+│ gf180mcu_fd_sc_mcu7t5v0__buf_3                                                                                                     │ 91                      │
+│ gf180mcu_fd_sc_mcu7t5v0__buf_4                                                                                                     │ 183                     │
+│ gf180mcu_fd_sc_mcu7t5v0__buf_8                                                                                                     │ 55                      │
+│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_1                                                                                                  │ 1116                    │
 │ gf180mcu_fd_sc_mcu7t5v0__clkbuf_16                                                                                                 │ 9                       │
-│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_2                                                                                                  │ 580                     │
-│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_4                                                                                                  │ 154                     │
-│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_8                                                                                                  │ 135                     │
-│ gf180mcu_fd_sc_mcu7t5v0__dlyb_1                                                                                                    │ 239                     │
+│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_2                                                                                                  │ 525                     │
+│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_4                                                                                                  │ 172                     │
+│ gf180mcu_fd_sc_mcu7t5v0__clkbuf_8                                                                                                  │ 132                     │
+│ gf180mcu_fd_sc_mcu7t5v0__dlyb_1                                                                                                    │ 228                     │
 └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┴─────────────────────────┘

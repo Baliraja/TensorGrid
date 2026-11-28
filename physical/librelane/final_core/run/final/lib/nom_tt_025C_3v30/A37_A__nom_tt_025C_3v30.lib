@@ -31,36 +31,36 @@ library (A37_A) {
   }
 
   cell ("A37_A") {
-    area : 1098071.250 
+    area : 1098061.375 
     is_macro_cell : true;
     pin("i_clk") {
       direction : input;
       clock : true;
-      capacitance : 0.1406;
+      capacitance : 0.1435;
       timing() {
         timing_sense : positive_unate;
         timing_type : min_clock_tree_path;
 	cell_rise(scalar) {
-          values("2.02108");
+          values("1.94088");
 	}
 	cell_fall(scalar) {
-          values("2.13034");
+          values("2.04912");
 	}
       }
       timing() {
         timing_sense : positive_unate;
         timing_type : max_clock_tree_path;
 	cell_rise(scalar) {
-          values("2.23781");
+          values("2.16543");
 	}
 	cell_fall(scalar) {
-          values("2.34477");
+          values("2.27173");
 	}
       }
     }
     pin("i_clk_PD") {
       direction : output;
-      capacitance : 0.0044;
+      capacitance : 0.0036;
     }
     pin("i_clk_PU") {
       direction : output;
@@ -68,127 +68,127 @@ library (A37_A) {
     }
     pin("i_rst_n") {
       direction : input;
-      capacitance : 0.0489;
+      capacitance : 0.0486;
     }
     pin("i_rst_n_PD") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0042;
     }
     pin("i_rst_n_PU") {
       direction : output;
-      capacitance : 0.0038;
+      capacitance : 0.0052;
     }
     pin("i_uart_rx") {
       direction : input;
-      capacitance : 0.0075;
+      capacitance : 0.0068;
       timing() {
         related_pin : "i_clk";
         timing_type : hold_rising;
 	rise_constraint(scalar) {
-          values("-0.31343");
+          values("-0.14378");
 	}
 	fall_constraint(scalar) {
-          values("-0.30567");
+          values("-0.14041");
 	}
       }
       timing() {
         related_pin : "i_clk";
         timing_type : setup_rising;
 	rise_constraint(scalar) {
-          values("0.60205");
+          values("0.42582");
 	}
 	fall_constraint(scalar) {
-          values("0.68686");
+          values("0.51924");
 	}
       }
     }
     pin("i_uart_rx_PD") {
       direction : output;
-      capacitance : 0.0046;
+      capacitance : 0.0041;
     }
     pin("i_uart_rx_PU") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0045;
     }
     pin("o_uart_tx_CS") {
       direction : output;
-      capacitance : 0.0076;
+      capacitance : 0.0038;
       timing() {
         related_pin : "i_clk";
         timing_type : rising_edge;
 	cell_rise(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("4.79685,4.84085,4.97214,5.19985,5.54785,6.03514,6.67714,7.48614,8.47414,9.65114");
+          values("4.68660,4.73060,4.86164,5.08960,5.43760,5.92464,6.56664,7.37564,8.36364,9.54064");
 	}
 	rise_transition(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("0.15384,0.21131,0.39920,0.77334,1.37929,2.23659,3.36571,4.79459,6.53071,8.61200");
+          values("0.15363,0.21156,0.39920,0.77339,1.37904,2.23609,3.36596,4.79409,6.53096,8.61200");
 	}
 	cell_fall(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("4.60931,4.65857,4.79057,4.98057,5.22157,5.51831,5.88457,6.33357,6.87757,7.52531");
+          values("4.51724,4.56676,4.69876,4.88876,5.12976,5.42624,5.79276,6.24176,6.78576,7.43324");
 	}
 	fall_transition(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("0.21855,0.26465,0.39255,0.59689,0.88347,1.28900,1.84073,2.56200,3.46300,4.54600");
+          values("0.21850,0.26470,0.39250,0.59679,0.88372,1.28900,1.84048,2.56200,3.46300,4.54600");
 	}
       }
     }
     pin("o_uart_tx_IE") {
       direction : output;
-      capacitance : 0.0041;
+      capacitance : 0.0040;
     }
     pin("o_uart_tx_IN") {
       direction : input;
-      capacitance : 0.0067;
+      capacitance : 0.0096;
     }
     pin("o_uart_tx_OE") {
       direction : output;
-      capacitance : 0.0051;
+      capacitance : 0.0074;
     }
     pin("o_uart_tx_OUT") {
       direction : output;
-      capacitance : 0.0045;
+      capacitance : 0.0038;
       timing() {
         related_pin : "i_clk";
         timing_type : rising_edge;
 	cell_rise(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("6.86289,6.90689,7.03889,7.26589,7.61389,8.10189,8.74389,9.55289,10.54089,11.71789");
+          values("6.31787,6.36187,6.49354,6.72087,7.06887,7.55654,8.19854,9.00754,9.99554,11.17254");
 	}
 	rise_transition(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("0.15440,0.21060,0.39920,0.77320,1.38000,2.23799,3.36500,4.79599,6.53000,8.61200");
+          values("0.15413,0.21093,0.39920,0.77327,1.37967,2.23734,3.36533,4.79534,6.53033,8.61200");
 	}
 	cell_fall(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("6.74187,6.79087,6.92358,7.11358,7.35387,7.65087,8.01687,8.46658,9.01058,9.65787");
+          values("6.15186,6.20086,6.33329,6.52329,6.76386,7.06086,7.42686,7.87629,8.42029,9.06786");
 	}
 	fall_transition(template_1) {
           index_1("0.00100,  0.00348,  0.01217,  0.02877,  0.05464,  0.09093,  0.13870,  0.19890,  0.27230,  0.35990");
-          values("0.21874,0.26460,0.39260,0.59686,0.88334,1.28830,1.84170,2.56270,3.46159,4.54600");
+          values("0.21869,0.26460,0.39260,0.59691,0.88329,1.28857,1.84143,2.56243,3.46213,4.54600");
 	}
       }
     }
     pin("o_uart_tx_PD") {
       direction : output;
-      capacitance : 0.0045;
+      capacitance : 0.0098;
     }
     pin("o_uart_tx_PDRV0") {
       direction : output;
-      capacitance : 0.0071;
+      capacitance : 0.0070;
     }
     pin("o_uart_tx_PDRV1") {
       direction : output;
-      capacitance : 0.0049;
+      capacitance : 0.0073;
     }
     pin("o_uart_tx_PU") {
       direction : output;
-      capacitance : 0.0072;
+      capacitance : 0.0085;
     }
     pin("o_uart_tx_SL") {
       direction : output;
-      capacitance : 0.0055;
+      capacitance : 0.0039;
     }
   }
 

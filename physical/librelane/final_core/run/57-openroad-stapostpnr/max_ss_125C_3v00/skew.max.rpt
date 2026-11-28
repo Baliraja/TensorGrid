@@ -5,10 +5,10 @@ Clock Skew (Setup)
 ======================= max_ss_125C_3v00 Corner ===================================
 
 Clock i_clk
-4.425934 source latency _35873_/CLK ^
--4.029664 target latency _36473_/CLK ^
+4.258807 source latency _36377_/CLK ^
+-3.820082 target latency _35693_/CLK ^
 0.500000 clock uncertainty
 0.000000 CRPR
 --------------
-0.896270 setup skew
+0.938725 setup skew
 

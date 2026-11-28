@@ -18,6 +18,7 @@ diearea_dbu:
 - 222000
 usable_area: 1232100
 blockages: []
+metal2_blockages: []
 routing_blockage_layers:
 - Metal1
 - Metal2
@@ -131,115 +132,87 @@ pins:
     - 1272
     - 200
     - 3172
-- user_pin_name: VDD
-  default_project_pin: VDD
-  project_pin: VDD
-  cell_terminal: DVDD
-  padring_instance: W13
-  physical_pad_slot: W13
-  cell: gf180mcu_fd_io__dvdd
-  direction: INOUT
-  use: POWER
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 69069
-    - 328828
-    - 70000
-    - 330728
-    extended_top_level:
-    - 70000
-    - 328828
-    - 70200
-    - 330728
-    translated_user:
-    - 0
-    - 33828
-    - 200
-    - 35728
-  - routing_layer: Metal2
-    top_level:
-    - 69069
-    - 326198
-    - 70000
-    - 328248
-    extended_top_level:
-    - 70000
-    - 326198
-    - 70200
-    - 328248
-    translated_user:
-    - 0
-    - 31198
-    - 200
-    - 33248
-  - routing_layer: Metal2
-    top_level:
-    - 69069
-    - 323828
-    - 70000
-    - 325878
-    extended_top_level:
-    - 70000
-    - 323828
-    - 70200
-    - 325878
-    translated_user:
-    - 0
-    - 28828
-    - 200
-    - 30878
-  - routing_layer: Metal2
-    top_level:
-    - 69069
-    - 321122
-    - 70000
-    - 323172
-    extended_top_level:
-    - 70000
-    - 321122
-    - 70200
-    - 323172
-    translated_user:
-    - 0
-    - 26122
-    - 200
-    - 28172
-  - routing_layer: Metal2
-    top_level:
-    - 69069
-    - 318752
-    - 70000
-    - 320802
-    extended_top_level:
-    - 70000
-    - 318752
-    - 70200
-    - 320802
-    translated_user:
-    - 0
-    - 23752
-    - 200
-    - 25802
-  - routing_layer: Metal2
-    top_level:
-    - 69069
-    - 316272
-    - 70000
-    - 318172
-    extended_top_level:
-    - 70000
-    - 316272
-    - 70200
-    - 318172
-    translated_user:
-    - 0
-    - 21272
-    - 200
-    - 23172
 - user_pin_name: i_clk
   default_project_pin: i_clk_PU
   project_pin: i_clk_PU
+  cell_terminal: PU
+  padring_instance: W13
+  physical_pad_slot: W13
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 66054
+    - 329731
+    - 70000
+    - 329807
+    extended_top_level:
+    - 70000
+    - 329731
+    - 70200
+    - 329807
+    translated_user:
+    - 0
+    - 34731
+    - 200
+    - 34807
+- user_pin_name: i_clk
+  default_project_pin: i_clk_PD
+  project_pin: i_clk_PD
+  cell_terminal: PD
+  padring_instance: W13
+  physical_pad_slot: W13
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 65990
+    - 328858
+    - 70000
+    - 328934
+    extended_top_level:
+    - 70000
+    - 328858
+    - 70200
+    - 328934
+    translated_user:
+    - 0
+    - 33858
+    - 200
+    - 33934
+- user_pin_name: i_clk
+  default_project_pin: i_clk
+  project_pin: i_clk
+  cell_terminal: Y
+  padring_instance: W13
+  physical_pad_slot: W13
+  cell: gf180mcu_fd_io__in_c
+  direction: INPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 63950
+    - 316752
+    - 70000
+    - 316828
+    extended_top_level:
+    - 70000
+    - 316752
+    - 70200
+    - 316828
+    translated_user:
+    - 0
+    - 21752
+    - 200
+    - 21828
+- user_pin_name: i_rst_n
+  default_project_pin: i_rst_n_PU
+  project_pin: i_rst_n_PU
   cell_terminal: PU
   padring_instance: W14
   physical_pad_slot: W14
@@ -263,9 +236,9 @@ pins:
     - 54731
     - 200
     - 54807
-- user_pin_name: i_clk
-  default_project_pin: i_clk_PD
-  project_pin: i_clk_PD
+- user_pin_name: i_rst_n
+  default_project_pin: i_rst_n_PD
+  project_pin: i_rst_n_PD
   cell_terminal: PD
   padring_instance: W14
   physical_pad_slot: W14
@@ -289,9 +262,9 @@ pins:
     - 53858
     - 200
     - 53934
-- user_pin_name: i_clk
-  default_project_pin: i_clk
-  project_pin: i_clk
+- user_pin_name: i_rst_n
+  default_project_pin: i_rst_n
+  project_pin: i_rst_n
   cell_terminal: Y
   padring_instance: W14
   physical_pad_slot: W14
@@ -315,9 +288,9 @@ pins:
     - 41752
     - 200
     - 41828
-- user_pin_name: i_rst_n
-  default_project_pin: i_rst_n_PU
-  project_pin: i_rst_n_PU
+- user_pin_name: i_uart_rx
+  default_project_pin: i_uart_rx_PU
+  project_pin: i_uart_rx_PU
   cell_terminal: PU
   padring_instance: W15
   physical_pad_slot: W15
@@ -341,9 +314,9 @@ pins:
     - 74731
     - 200
     - 74807
-- user_pin_name: i_rst_n
-  default_project_pin: i_rst_n_PD
-  project_pin: i_rst_n_PD
+- user_pin_name: i_uart_rx
+  default_project_pin: i_uart_rx_PD
+  project_pin: i_uart_rx_PD
   cell_terminal: PD
   padring_instance: W15
   physical_pad_slot: W15
@@ -367,9 +340,9 @@ pins:
     - 73858
     - 200
     - 73934
-- user_pin_name: i_rst_n
-  default_project_pin: i_rst_n
-  project_pin: i_rst_n
+- user_pin_name: i_uart_rx
+  default_project_pin: i_uart_rx
+  project_pin: i_uart_rx
   cell_terminal: Y
   padring_instance: W15
   physical_pad_slot: W15
@@ -393,19 +366,123 @@ pins:
     - 61752
     - 200
     - 61828
-- user_pin_name: i_uart_rx
-  default_project_pin: i_uart_rx_PU
-  project_pin: i_uart_rx_PU
-  cell_terminal: PU
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_CS
+  project_pin: o_uart_tx_CS
+  cell_terminal: CS
   padring_instance: W16
   physical_pad_slot: W16
-  cell: gf180mcu_fd_io__in_c
+  cell: gf180mcu_fd_io__bi_t
   direction: OUTPUT
   use: SIGNAL
   rectangles:
   - routing_layer: Metal2
     top_level:
-    - 66054
+    - 65709
+    - 390252
+    - 70000
+    - 390328
+    extended_top_level:
+    - 70000
+    - 390252
+    - 70200
+    - 390328
+    translated_user:
+    - 0
+    - 95252
+    - 200
+    - 95328
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_SL
+  project_pin: o_uart_tx_SL
+  cell_terminal: SL
+  padring_instance: W16
+  physical_pad_slot: W16
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 53028
+    - 377190
+    - 70000
+    - 377266
+    extended_top_level:
+    - 70000
+    - 377190
+    - 70200
+    - 377266
+    translated_user:
+    - 0
+    - 82190
+    - 200
+    - 82266
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_IE
+  project_pin: o_uart_tx_IE
+  cell_terminal: IE
+  padring_instance: W16
+  physical_pad_slot: W16
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 66984
+    - 388647
+    - 70000
+    - 388723
+    extended_top_level:
+    - 70000
+    - 388647
+    - 70200
+    - 388723
+    translated_user:
+    - 0
+    - 93647
+    - 200
+    - 93723
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_OE
+  project_pin: o_uart_tx_OE
+  cell_terminal: OE
+  padring_instance: W16
+  physical_pad_slot: W16
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 53268
+    - 376898
+    - 70000
+    - 376974
+    extended_top_level:
+    - 70000
+    - 376898
+    - 70200
+    - 376974
+    translated_user:
+    - 0
+    - 81898
+    - 200
+    - 81974
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_PU
+  project_pin: o_uart_tx_PU
+  cell_terminal: PU
+  padring_instance: W16
+  physical_pad_slot: W16
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 66084
     - 389731
     - 70000
     - 389807
@@ -419,19 +496,19 @@ pins:
     - 94731
     - 200
     - 94807
-- user_pin_name: i_uart_rx
-  default_project_pin: i_uart_rx_PD
-  project_pin: i_uart_rx_PD
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_PD
+  project_pin: o_uart_tx_PD
   cell_terminal: PD
   padring_instance: W16
   physical_pad_slot: W16
-  cell: gf180mcu_fd_io__in_c
+  cell: gf180mcu_fd_io__bi_t
   direction: OUTPUT
   use: SIGNAL
   rectangles:
   - routing_layer: Metal2
     top_level:
-    - 65990
+    - 66020
     - 388858
     - 70000
     - 388934
@@ -445,19 +522,97 @@ pins:
     - 93858
     - 200
     - 93934
-- user_pin_name: i_uart_rx
-  default_project_pin: i_uart_rx
-  project_pin: i_uart_rx
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_OUT
+  project_pin: o_uart_tx_OUT
+  cell_terminal: A
+  padring_instance: W16
+  physical_pad_slot: W16
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 52892
+    - 377044
+    - 70000
+    - 377120
+    extended_top_level:
+    - 70000
+    - 377044
+    - 70200
+    - 377120
+    translated_user:
+    - 0
+    - 82044
+    - 200
+    - 82120
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_PDRV0
+  project_pin: o_uart_tx_PDRV0
+  cell_terminal: PDRV0
+  padring_instance: W16
+  physical_pad_slot: W16
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 52933
+    - 389502
+    - 70000
+    - 389578
+    extended_top_level:
+    - 70000
+    - 389502
+    - 70200
+    - 389578
+    translated_user:
+    - 0
+    - 94502
+    - 200
+    - 94578
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_PDRV1
+  project_pin: o_uart_tx_PDRV1
+  cell_terminal: PDRV1
+  padring_instance: W16
+  physical_pad_slot: W16
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 52998
+    - 389360
+    - 70000
+    - 389436
+    extended_top_level:
+    - 70000
+    - 389360
+    - 70200
+    - 389436
+    translated_user:
+    - 0
+    - 94360
+    - 200
+    - 94436
+- user_pin_name: o_uart_tx
+  default_project_pin: o_uart_tx_IN
+  project_pin: o_uart_tx_IN
   cell_terminal: Y
   padring_instance: W16
   physical_pad_slot: W16
-  cell: gf180mcu_fd_io__in_c
+  cell: gf180mcu_fd_io__bi_t
   direction: INPUT
   use: SIGNAL
   rectangles:
   - routing_layer: Metal2
     top_level:
-    - 63950
+    - 63980
     - 376752
     - 70000
     - 376828
@@ -471,302 +626,231 @@ pins:
     - 81752
     - 200
     - 81828
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_CS
-  project_pin: o_uart_tx_CS
-  cell_terminal: CS
+- user_pin_name: VDD
+  default_project_pin: VDD
+  project_pin: VDD
+  cell_terminal: DVDD
   padring_instance: W17
   physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
+  cell: gf180mcu_fd_io__dvdd
+  direction: INOUT
+  use: POWER
   rectangles:
   - routing_layer: Metal2
     top_level:
-    - 65709
-    - 410252
+    - 69069
+    - 408828
     - 70000
-    - 410328
+    - 410728
     extended_top_level:
     - 70000
-    - 410252
+    - 408828
     - 70200
-    - 410328
+    - 410728
     translated_user:
     - 0
-    - 115252
+    - 113828
     - 200
-    - 115328
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_SL
-  project_pin: o_uart_tx_SL
-  cell_terminal: SL
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
+    - 115728
   - routing_layer: Metal2
     top_level:
-    - 53028
-    - 397190
+    - 69069
+    - 406198
     - 70000
-    - 397266
+    - 408248
     extended_top_level:
     - 70000
-    - 397190
+    - 406198
     - 70200
-    - 397266
+    - 408248
     translated_user:
     - 0
-    - 102190
+    - 111198
     - 200
-    - 102266
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_IE
-  project_pin: o_uart_tx_IE
-  cell_terminal: IE
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
+    - 113248
   - routing_layer: Metal2
     top_level:
-    - 66984
-    - 408647
+    - 69069
+    - 403828
     - 70000
-    - 408723
+    - 405878
     extended_top_level:
     - 70000
-    - 408647
+    - 403828
     - 70200
-    - 408723
+    - 405878
     translated_user:
     - 0
-    - 113647
+    - 108828
     - 200
-    - 113723
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_OE
-  project_pin: o_uart_tx_OE
-  cell_terminal: OE
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
+    - 110878
   - routing_layer: Metal2
     top_level:
-    - 53268
-    - 396898
+    - 69069
+    - 401122
     - 70000
-    - 396974
+    - 403172
     extended_top_level:
     - 70000
-    - 396898
+    - 401122
     - 70200
-    - 396974
+    - 403172
     translated_user:
     - 0
-    - 101898
+    - 106122
     - 200
-    - 101974
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_PU
-  project_pin: o_uart_tx_PU
-  cell_terminal: PU
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
+    - 108172
   - routing_layer: Metal2
     top_level:
-    - 66084
-    - 409731
+    - 69069
+    - 398752
     - 70000
-    - 409807
+    - 400802
     extended_top_level:
     - 70000
-    - 409731
+    - 398752
     - 70200
-    - 409807
+    - 400802
     translated_user:
     - 0
-    - 114731
+    - 103752
     - 200
-    - 114807
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_PD
-  project_pin: o_uart_tx_PD
-  cell_terminal: PD
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
+    - 105802
   - routing_layer: Metal2
     top_level:
-    - 66020
-    - 408858
+    - 69069
+    - 396272
     - 70000
-    - 408934
+    - 398172
     extended_top_level:
     - 70000
-    - 408858
+    - 396272
     - 70200
-    - 408934
+    - 398172
     translated_user:
     - 0
-    - 113858
+    - 101272
     - 200
-    - 113934
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_OUT
-  project_pin: o_uart_tx_OUT
-  cell_terminal: A
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 52892
-    - 397044
-    - 70000
-    - 397120
-    extended_top_level:
-    - 70000
-    - 397044
-    - 70200
-    - 397120
-    translated_user:
-    - 0
-    - 102044
-    - 200
-    - 102120
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_PDRV0
-  project_pin: o_uart_tx_PDRV0
-  cell_terminal: PDRV0
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 52933
-    - 409502
-    - 70000
-    - 409578
-    extended_top_level:
-    - 70000
-    - 409502
-    - 70200
-    - 409578
-    translated_user:
-    - 0
-    - 114502
-    - 200
-    - 114578
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_PDRV1
-  project_pin: o_uart_tx_PDRV1
-  cell_terminal: PDRV1
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: OUTPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 52998
-    - 409360
-    - 70000
-    - 409436
-    extended_top_level:
-    - 70000
-    - 409360
-    - 70200
-    - 409436
-    translated_user:
-    - 0
-    - 114360
-    - 200
-    - 114436
-- user_pin_name: o_uart_tx
-  default_project_pin: o_uart_tx_IN
-  project_pin: o_uart_tx_IN
-  cell_terminal: Y
-  padring_instance: W17
-  physical_pad_slot: W17
-  cell: gf180mcu_fd_io__bi_t
-  direction: INPUT
-  use: SIGNAL
-  rectangles:
-  - routing_layer: Metal2
-    top_level:
-    - 63980
-    - 396752
-    - 70000
-    - 396828
-    extended_top_level:
-    - 70000
-    - 396752
-    - 70200
-    - 396828
-    translated_user:
-    - 0
-    - 101752
-    - 200
-    - 101828
+    - 103172
 project_gds_size:
-  source_gds: /Users/kanobailey/chipathon/2026/gds/A37/integration_final.gds
-  top_cell: integration_final
-  layer: 0
-  datatype: 0
+  source_gds: /Users/kanobailey/chipathon/2026/data/A37/physical/librelane/final_core/run/final/gds/A37_A.gds
+  top_cell: A37_A
+  block_type: digital
   layout_dbu_microns: 0.001
-  rectangle_dbu:
+  physical_bbox_dbu:
+  - 30930
+  - 30930
+  - 1078990
+  - 1078430
+  physical_bbox_microns:
+  - '30.93'
+  - '30.93'
+  - '1078.99'
+  - '1078.43'
+  prboundary_dbu:
   - 0
   - 0
-  - 1000000
-  - 1000000
-  width_microns: '1000'
-  height_microns: '1000'
+  - 1110000
+  - 1110000
+  prboundary_microns:
+  - '0'
+  - '0'
+  - '1110'
+  - '1110'
+  width_microns: '1048.06'
+  height_microns: '1047.5'
   top_cell_text:
-  - text: o_uart_tx
+  - text: VDD
+    layer: 36
+    datatype: 10
+  - text: VDD
+    layer: 36
+    datatype: 10
+  - text: VDD
+    layer: 36
+    datatype: 10
+  - text: VDD
+    layer: 36
+    datatype: 10
+  - text: VDD
+    layer: 36
+    datatype: 10
+  - text: VDD
+    layer: 36
+    datatype: 10
+  - text: VSS
+    layer: 36
+    datatype: 10
+  - text: VSS
+    layer: 36
+    datatype: 10
+  - text: VSS
+    layer: 36
+    datatype: 10
+  - text: VSS
+    layer: 36
+    datatype: 10
+  - text: VSS
+    layer: 36
+    datatype: 10
+  - text: VSS
     layer: 36
     datatype: 10
   - text: i_clk
-    layer: 42
+    layer: 36
+    datatype: 10
+  - text: i_clk_PD
+    layer: 36
+    datatype: 10
+  - text: i_clk_PU
+    layer: 36
     datatype: 10
   - text: i_rst_n
-    layer: 42
+    layer: 36
+    datatype: 10
+  - text: i_rst_n_PD
+    layer: 36
+    datatype: 10
+  - text: i_rst_n_PU
+    layer: 36
     datatype: 10
   - text: i_uart_rx
-    layer: 42
+    layer: 36
     datatype: 10
-  - text: VDD
-    layer: 46
+  - text: i_uart_rx_PD
+    layer: 36
     datatype: 10
-  - text: VSS
-    layer: 46
+  - text: i_uart_rx_PU
+    layer: 36
     datatype: 10
-  - text: VDD
-    layer: 81
+  - text: o_uart_tx_CS
+    layer: 36
     datatype: 10
-  - text: VSS
-    layer: 81
+  - text: o_uart_tx_IE
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_IN
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_OE
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_OUT
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_PD
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_PDRV0
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_PDRV1
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_PU
+    layer: 36
+    datatype: 10
+  - text: o_uart_tx_SL
+    layer: 36
     datatype: 10
 participant_pin_count: 6
